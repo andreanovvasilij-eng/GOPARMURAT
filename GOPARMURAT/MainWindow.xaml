@@ -1,0 +1,71 @@
+﻿<Window x:Class="GOPARMURAT.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GOPARMURAT"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid Margin="50">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock
+        Grid.Row="0"
+        Text="Введите число от 1 до 100"
+        FontSize="20"
+        Margin="0,0,0,5"
+        HorizontalAlignment="Center"/>
+
+            <TextBox
+        Grid.Row="1"
+        Name="TextBoxUserNumber"
+        TextAlignment="Center"
+        FontSize="16"
+        Height="35"
+        Width="500"
+        Margin="0,0,0,10"/>
+
+            <Button
+        Grid.Row="2"
+        Content="Проверить"
+        FontSize="20"
+        Height="50"
+        Width="500"
+        Click="Button_Click"
+        Margin="0,0,0,10"/>
+
+            <TextBlock
+        Grid.Row="3"
+        Name="TextBlockHint"
+        Text="Подсказка: "
+        FontSize="20"
+        Margin="0,0,0,10"
+        HorizontalAlignment="Center"/>
+
+            <TextBlock
+        Grid.Row="4"
+        Name="TextBlockAttempt"
+        Text="Количество попыток: "
+        FontSize="20"
+        Margin="0,0,0,10"
+        HorizontalAlignment="Center"/>
+
+            <Button
+        Grid.Row="5"
+        Content="Начать новую игру"
+        FontSize="20"
+        Height="50"
+        Width="500"
+        Click="Button_Click_1"
+        Margin="0,10,0,0"/>
+        </Grid>
+    </Grid>
+</Window>

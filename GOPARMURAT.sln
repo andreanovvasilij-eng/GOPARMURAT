@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GOPARMURAT", "GOPARMURAT\GOPARMURAT.csproj", "{18B9E013-3B9E-41E9-84D8-AE3A0122C08C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{18B9E013-3B9E-41E9-84D8-AE3A0122C08C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18B9E013-3B9E-41E9-84D8-AE3A0122C08C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18B9E013-3B9E-41E9-84D8-AE3A0122C08C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18B9E013-3B9E-41E9-84D8-AE3A0122C08C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F48B5010-F489-4C4F-9C52-19ACAB012C00}
+	EndGlobalSection
+EndGlobal
